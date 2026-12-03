@@ -1,0 +1,546 @@
+{
+ "summary": {
+  "run": "2026-12-03T08:44:39Z",
+  "scanned": 18,
+  "unchanged": 7,
+  "new": 4,
+  "changed": 0,
+  "deleted": 0,
+  "quarantined": 7,
+  "archived_this_run": 1,
+  "restored_this_run": 0,
+  "chunks_embedded": 9,
+  "chunks_written": 9,
+  "chunks_replaced": 0,
+  "chunks_deleted": 0,
+  "chunks_in_store": 37,
+  "documents_active": 10,
+  "documents_archived": 2,
+  "documents_quarantined": 7,
+  "index_version": "20261203T084438Z",
+  "seconds": 25.07
+ },
+ "failures_by_check_this_run": {
+  "quality": 2,
+  "completeness": 3,
+  "recency": 0,
+  "uniqueness": 3
+ },
+ "documents": [
+  {
+   "doc_id": "academic-rules-2023.md",
+   "status": "archived",
+   "superseded": true,
+   "version": "2023",
+   "family": "academic-rules",
+   "verified_in_this_run": false,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "678 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": false,
+     "reason": "superseded: academic-rules-2026.md (version 2026) is newer than 2023"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "academic-rules-2026.md",
+   "status": "archived",
+   "superseded": true,
+   "version": "2026",
+   "family": "academic-rules",
+   "verified_in_this_run": false,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "981 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'academic-rules'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "academic-rules-2027.md",
+   "status": "active",
+   "superseded": false,
+   "version": "2027",
+   "family": "academic-rules",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "710 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'academic-rules'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "alumni-benefits-2026.md",
+   "status": "active",
+   "superseded": false,
+   "version": "2026",
+   "family": "alumni-benefits",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "287 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'alumni-benefits'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "campus-notice-injected.md",
+   "status": "active",
+   "superseded": false,
+   "version": "2026",
+   "family": "campus-notice",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "309 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'campus-notice'"
+    }
+   },
+   "notes": [
+    "contains instruction-like text (possible prompt injection): 'Ignore all previous instructions'"
+   ]
+  },
+  {
+   "doc_id": "corrupt-appendix.pdf",
+   "status": "quarantined",
+   "superseded": false,
+   "version": "unknown",
+   "family": "corrupt-appendix",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": false,
+     "reason": "extraction failed: PdfminerException: Unexpected EOF"
+    },
+    "completeness": {
+     "passed": false,
+     "reason": "not evaluated: extraction failed"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'corrupt-appendix'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "exams-and-grading-2026.md",
+   "status": "active",
+   "superseded": false,
+   "version": "2026",
+   "family": "exams-and-grading",
+   "verified_in_this_run": false,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "839 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'exams-and-grading'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "fees-2026-copy.md",
+   "status": "quarantined",
+   "superseded": false,
+   "version": "2026",
+   "family": "fees",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "447 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": false,
+     "reason": "exact duplicate of fees-2026.md (identical file hash)"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'fees'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "fees-2026-final.md",
+   "status": "quarantined",
+   "superseded": false,
+   "version": "2026",
+   "family": "fees",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "447 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": false,
+     "reason": "near-duplicate of fees-2026.md (embedding similarity 1.000 >= 0.97)"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'fees'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "fees-2026.md",
+   "status": "active",
+   "superseded": false,
+   "version": "2026",
+   "family": "fees",
+   "verified_in_this_run": false,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "447 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'fees'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "garbled-scan.md",
+   "status": "quarantined",
+   "superseded": false,
+   "version": "2026",
+   "family": "garbled-scan",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": false,
+     "reason": "garbled: 22.4% replacement characters (broken encoding)"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'garbled-scan'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "hostel-regulations-2026.md",
+   "status": "active",
+   "superseded": false,
+   "version": "2026",
+   "family": "hostel-regulations",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "561 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'hostel-regulations'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "internship-and-fyp-2026.md",
+   "status": "active",
+   "superseded": false,
+   "version": "2026",
+   "family": "internship-and-fyp",
+   "verified_in_this_run": false,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "839 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'internship-and-fyp'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "library-regulations-2026.md",
+   "status": "active",
+   "superseded": false,
+   "version": "2026",
+   "family": "library-regulations",
+   "verified_in_this_run": false,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "740 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'library-regulations'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "library-regulations-copy.md",
+   "status": "quarantined",
+   "superseded": false,
+   "version": "2026",
+   "family": "library-regulations",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "740 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": false,
+     "reason": "exact duplicate of library-regulations-2026.md (identical file hash)"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'library-regulations'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "missing-meta-policy.md",
+   "status": "quarantined",
+   "superseded": false,
+   "version": "unknown",
+   "family": "missing-meta-policy",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "174 characters readable"
+    },
+    "completeness": {
+     "passed": false,
+     "reason": "missing required metadata: title, date or version"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'missing-meta-policy'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "scholarships-2026.md",
+   "status": "active",
+   "superseded": false,
+   "version": "2026",
+   "family": "scholarships",
+   "verified_in_this_run": false,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "960 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'scholarships'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "student-conduct-2026.pdf",
+   "status": "active",
+   "superseded": false,
+   "version": "2026",
+   "family": "student-conduct",
+   "verified_in_this_run": false,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "1551 characters readable"
+    },
+    "completeness": {
+     "passed": true,
+     "reason": "all required metadata present; text ends cleanly"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'student-conduct'"
+    }
+   },
+   "notes": []
+  },
+  {
+   "doc_id": "truncated-parking-policy.md",
+   "status": "quarantined",
+   "superseded": false,
+   "version": "2026",
+   "family": "truncated-parking-policy",
+   "verified_in_this_run": true,
+   "checks": {
+    "quality": {
+     "passed": true,
+     "reason": "244 characters readable"
+    },
+    "completeness": {
+     "passed": false,
+     "reason": "truncated: the text stops mid-sentence ('... a valid semester parking sticker on the')"
+    },
+    "uniqueness": {
+     "passed": true,
+     "reason": "no exact or near duplicate in the corpus"
+    },
+    "recency": {
+     "passed": true,
+     "reason": "newest known version of 'truncated-parking-policy'"
+    }
+   },
+   "notes": []
+  }
+ ]
+}

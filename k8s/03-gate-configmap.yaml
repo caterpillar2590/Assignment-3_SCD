@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: rahbar-gate-config
+  namespace: rahbar-ragops
+data:
+  gate.yaml: |
+    max_recall5_drop: 0.02
+    min_recall5: 0.70
+    min_faithfulness: 0.70
+    min_citation_validity: 0.95
+    min_abstention_correctness: 1.0
+    max_abstention_drop: 0.0
+    max_p95_latency_ms: 120000.0
+    min_embed_gap: 0.20

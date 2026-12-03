@@ -1,0 +1,49 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: ingest
+  namespace: rahbar-ragops
+spec:
+  backoffLimit: 2
+  template:
+    metadata:
+      labels:
+        app: indexer
+    spec:
+      restartPolicy: OnFailure
+      initContainers:
+        - name: seed-corpus
+          image: rahbar-ragops-indexer:v1
+          imagePullPolicy: IfNotPresent
+          command:
+            - sh
+            - -c
+            - |
+              mkdir -p /data/corpus /data/lake /data/traces /data/eval-results
+              if [ -z "$(ls -A /data/corpus)" ]; then
+                cp /app/corpus/batch_a/* /data/corpus/
+              fi
+          volumeMounts:
+            - name: data
+              mountPath: /data
+      containers:
+        - name: indexer
+          image: rahbar-ragops-indexer:v1
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: rahbar-config
+          resources:
+            requests:
+              cpu: "200m"
+              memory: "256Mi"
+            limits:
+              cpu: "1000m"
+              memory: "768Mi"
+          volumeMounts:
+            - name: data
+              mountPath: /data
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: ragops-data-pvc

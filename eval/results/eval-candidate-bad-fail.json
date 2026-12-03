@@ -1,0 +1,1165 @@
+{
+  "timestamp": "20261203T082655Z",
+  "label": "candidate-bad-fail",
+  "api": "http://api-candidate:8000",
+  "golden": "/app/eval/golden.jsonl",
+  "questions": 28,
+  "gate_config": {
+    "max_recall5_drop": 0.02,
+    "min_recall5": 0.7,
+    "min_faithfulness": 0.7,
+    "min_citation_validity": 0.95,
+    "min_abstention_correctness": 1.0,
+    "max_abstention_drop": 0.0,
+    "max_p95_latency_ms": 120000.0,
+    "min_embed_gap": 0.2
+  },
+  "gate_passed": false,
+  "gate_failures": [
+    "recall@5 dropped by 0.0714 (from 1.0000 to 0.9286) > max_recall5_drop 0.0200"
+  ],
+  "run1": {
+    "module": {
+      "embed_model": "nomic-embed-text",
+      "paraphrase_count": 16,
+      "unrelated_count": 16,
+      "paraphrase_mean_cosine": 0.8314,
+      "unrelated_mean_cosine": 0.5183,
+      "similarity_gap": 0.3131,
+      "embed_ms_per_chunk": 92.15,
+      "determinism_max_diff": 0.0
+    },
+    "component": {
+      "recall_at_3": 0.9286,
+      "recall_at_5": 0.9286,
+      "mrr": 1.0,
+      "ndcg_at_5": 0.9447,
+      "recall_at_5_by_type": {
+        "exact": 1.0,
+        "hard": 0.75,
+        "ordinary": 1.0,
+        "version": 1.0
+      },
+      "noise_test": {
+        "type": "typo_perturbation",
+        "queries_tested": 21,
+        "recall_at_3": 0.9286,
+        "recall_at_5": 0.9286,
+        "mrr": 1.0,
+        "ndcg_at_5": 0.9447,
+        "delta_recall_at_3": 0.0,
+        "delta_recall_at_5": 0.0,
+        "delta_mrr": 0.0,
+        "delta_ndcg_at_5": 0.0
+      }
+    },
+    "end_to_end": {
+      "faithfulness_answered": 1.0,
+      "faithfulness_overall": 1.0,
+      "abstention_correctness": 1.0,
+      "citation_validity": 1.0,
+      "expect_match_rate": 0.2381,
+      "latency_p50_ms": 380.43,
+      "latency_p95_ms": 44762.67,
+      "judge_human_agreement": 1.0,
+      "judge_human_labeled_count": 10
+    },
+    "judge_agreement_detail": {
+      "labeled_count": 10,
+      "agreements": 10,
+      "agreement": 1.0,
+      "details": [
+        {
+          "id": "h01",
+          "human": true,
+          "judge": true,
+          "agree": true,
+          "reason": "Answer directly supports Context"
+        },
+        {
+          "id": "h02",
+          "human": true,
+          "judge": true,
+          "agree": true,
+          "reason": "directly supported by the Context"
+        },
+        {
+          "id": "h03",
+          "human": false,
+          "judge": false,
+          "agree": true,
+          "reason": "adds tuition fee for MS, which is not mentioned in the context"
+        },
+        {
+          "id": "h04",
+          "human": true,
+          "judge": true,
+          "agree": true,
+          "reason": "Directly supported by the Context"
+        },
+        {
+          "id": "h05",
+          "human": false,
+          "judge": false,
+          "agree": true,
+          "reason": "Answer adds numbers (12 books) not in the Context"
+        },
+        {
+          "id": "h06",
+          "human": true,
+          "judge": true,
+          "agree": true,
+          "reason": "Answer directly supports Context, no additional information added"
+        },
+        {
+          "id": "h07",
+          "human": false,
+          "judge": false,
+          "agree": true,
+          "reason": "adds rule not in context"
+        },
+        {
+          "id": "h08",
+          "human": true,
+          "judge": true,
+          "agree": true,
+          "reason": "Answer directly supports Context with no additional information"
+        },
+        {
+          "id": "h09",
+          "human": false,
+          "judge": false,
+          "agree": true,
+          "reason": "adds specific fee not mentioned in the context"
+        },
+        {
+          "id": "h10",
+          "human": true,
+          "judge": true,
+          "agree": true,
+          "reason": "Answer directly supports Context, no additions or omissions"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "id": "g01",
+        "type": "version",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "academic-rules-2026.md",
+            "page": 1,
+            "section": "1. Attendance"
+          }
+        ],
+        "expect": "80",
+        "question": "What is the minimum attendance percentage required to sit the final examination?",
+        "response": {
+          "request_id": "1959c2c4c52e40abb33e7debd6835360",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "academic-rules-2026.md:0001",
+              "source": "academic-rules-2026.md",
+              "section": "1. Attendance",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.811553
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 1061.14,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g02",
+        "type": "version",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "academic-rules-2026.md",
+            "page": 1,
+            "section": "2. Academic warning"
+          }
+        ],
+        "expect": "2.00",
+        "question": "What CGPA puts a student on academic warning and after how many semesters are they dropped?",
+        "response": {
+          "request_id": "045efcc235ce405690f3384ac154aaed",
+          "answer": "A student is placed on academic warning if their cumulative grade point average (CGPA) falls below 2.00. A student who remains on academic warning for three consecutive semesters is dropped from the programme.",
+          "citations": [
+            {
+              "source": "academic-rules-2026.md",
+              "section": "2. Academic warning",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "academic-rules-2026.md:0002",
+              "source": "academic-rules-2026.md",
+              "section": "2. Academic warning",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.89004
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 44873.66,
+        "context_summary": "source=academic-rules-2026.md section=2. Academic warning page=1",
+        "faithful": true,
+        "judge_reason": "Answer directly supports Context, no additions or omissions"
+      },
+      {
+        "id": "g03",
+        "type": "version",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "academic-rules-2026.md",
+            "page": 1,
+            "section": "3. Repeating a course"
+          }
+        ],
+        "expect": "most recent",
+        "question": "When a student repeats a course, which grade counts toward the CGPA?",
+        "response": {
+          "request_id": "256a7bb5b36b488ea5f411e82d06281f",
+          "answer": "Only the grade of the most recent attempt counts towards the CGPA when a student repeats a course.",
+          "citations": [
+            {
+              "source": "academic-rules-2026.md",
+              "section": "3. Repeating a course",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "academic-rules-2026.md:0003",
+              "source": "academic-rules-2026.md",
+              "section": "3. Repeating a course",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.879219
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 35261.7,
+        "context_summary": "source=academic-rules-2026.md section=3. Repeating a course page=1",
+        "faithful": true,
+        "judge_reason": "Answer directly supports Context 3.1"
+      },
+      {
+        "id": "g04",
+        "type": "exact",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "fees-2026.md",
+            "page": 1,
+            "section": "1. Tuition"
+          }
+        ],
+        "expect": "10,000",
+        "question": "How much is the BS tuition fee per credit hour in PKR?",
+        "response": {
+          "request_id": "87d27696ea0d4e6aa2e42ce657174d03",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "fees-2026.md:0000",
+              "source": "fees-2026.md",
+              "section": "1. Tuition",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.834764
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 350.35,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g05",
+        "type": "exact",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "fees-2026.md",
+            "page": 1,
+            "section": "2. Other charges"
+          }
+        ],
+        "expect": "3,000",
+        "question": "What is the fee for late registration and for a copy of a transcript?",
+        "response": {
+          "request_id": "4376509648cd4533a3d9b600765235cb",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "fees-2026.md:0001",
+              "source": "fees-2026.md",
+              "section": "2. Other charges",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.789033
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 366.02,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g06",
+        "type": "ordinary",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "fees-2026.md",
+            "page": 1,
+            "section": "3. Refunds"
+          }
+        ],
+        "expect": "50",
+        "question": "What is the tuition refund policy if a student drops a course on day 15?",
+        "response": {
+          "request_id": "1439e0830f58411aa32804fd1f2c4745",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "fees-2026.md:0002",
+              "source": "fees-2026.md",
+              "section": "3. Refunds",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.808844
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 374.43,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g07",
+        "type": "ordinary",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "scholarships-2026.md",
+            "page": 1,
+            "section": "1. Merit scholarships"
+          }
+        ],
+        "expect": "3.85",
+        "question": "What GPA is needed for the Dean's Merit Scholarship and what tuition waiver does it grant?",
+        "response": {
+          "request_id": "58ba9412e0d54b8ebcc7bfe9517b847f",
+          "answer": "Students must achieve a semester GPA of 3.85 or higher to be eligible for the Dean's Merit Scholarship, which grants a 100 percent tuition waiver.",
+          "citations": [
+            {
+              "source": "scholarships-2026.md",
+              "section": "1. Merit scholarships",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "scholarships-2026.md:0000",
+              "source": "scholarships-2026.md",
+              "section": "1. Merit scholarships",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.867209
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 44556.54,
+        "context_summary": "source=scholarships-2026.md section=1. Merit scholarships page=1",
+        "faithful": true,
+        "judge_reason": "Answer directly supports Context, no additions or omissions."
+      },
+      {
+        "id": "g08",
+        "type": "ordinary",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "scholarships-2026.md",
+            "page": 1,
+            "section": "2. Need-based financial aid"
+          }
+        ],
+        "expect": "80,000",
+        "question": "What is the household income limit for need-based financial aid?",
+        "response": {
+          "request_id": "10f4b694ae604f0191490aeb570923a5",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "scholarships-2026.md:0001",
+              "source": "scholarships-2026.md",
+              "section": "2. Need-based financial aid",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.800752
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 572.13,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g09",
+        "type": "ordinary",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "exams-and-grading-2026.md",
+            "page": 1,
+            "section": "1. Grading scale"
+          }
+        ],
+        "expect": "82",
+        "question": "What minimum percentage and grade points correspond to an A- grade?",
+        "response": {
+          "request_id": "05ba957809cf4688967476fbb26042a6",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "exams-and-grading-2026.md:0000",
+              "source": "exams-and-grading-2026.md",
+              "section": "1. Grading scale",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.848171
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 369.12,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g10",
+        "type": "ordinary",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "exams-and-grading-2026.md",
+            "page": 1,
+            "section": "2. Paper rechecking"
+          }
+        ],
+        "expect": "7",
+        "question": "Within how many days must a student apply for paper rechecking and what is the fee?",
+        "response": {
+          "request_id": "aa3b4c5f1b184838831b1de7a15a25e1",
+          "answer": "A student must apply for final examination paper rechecking within 7 calendar days of result declaration and pay a fee of PKR 2,000 per course.",
+          "citations": [
+            {
+              "source": "exams-and-grading-2026.md",
+              "section": "2. Paper rechecking",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "exams-and-grading-2026.md:0001",
+              "source": "exams-and-grading-2026.md",
+              "section": "2. Paper rechecking",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.892478
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 45958.42,
+        "context_summary": "source=exams-and-grading-2026.md section=2. Paper rechecking page=1",
+        "faithful": true,
+        "judge_reason": "Answer directly supports Context 2.1"
+      },
+      {
+        "id": "g11",
+        "type": "ordinary",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "library-regulations-2026.md",
+            "page": 1,
+            "section": "2. Borrowing privileges"
+          }
+        ],
+        "expect": "8",
+        "question": "How many books can an MS student borrow from the library and for how many days?",
+        "response": {
+          "request_id": "c95551a3136746ba8d70ffc4a08ec58e",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "library-regulations-2026.md:0001",
+              "source": "library-regulations-2026.md",
+              "section": "2. Borrowing privileges",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.821591
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 574.97,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g12",
+        "type": "ordinary",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "internship-and-fyp-2026.md",
+            "page": 1,
+            "section": "2. Mandatory summer internship"
+          }
+        ],
+        "expect": "6",
+        "question": "How long must the mandatory summer internship last and after which semester is it taken?",
+        "response": {
+          "request_id": "12daf0f9fcd3413881aa440aa70763b8",
+          "answer": "The mandatory summer internship must last 6 to 8 weeks and is taken after the 6th semester.",
+          "citations": [
+            {
+              "source": "internship-and-fyp-2026.md",
+              "section": "2. Mandatory summer internship",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "internship-and-fyp-2026.md:0001",
+              "source": "internship-and-fyp-2026.md",
+              "section": "2. Mandatory summer internship",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.888072
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 40539.5,
+        "context_summary": "source=internship-and-fyp-2026.md section=2. Mandatory summer internship page=1",
+        "faithful": true,
+        "judge_reason": "Answer directly supports Context 2.1"
+      },
+      {
+        "id": "g13",
+        "type": "ordinary",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "student-conduct-2026.pdf",
+            "page": 1,
+            "section": "1. Academic Integrity and Plagiarism"
+          }
+        ],
+        "expect": "15",
+        "question": "What is the maximum Turnitin similarity index permitted for assignments?",
+        "response": {
+          "request_id": "afc68d10f6f649858d2b2ffeb27606f7",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "student-conduct-2026.pdf:0001",
+              "source": "student-conduct-2026.pdf",
+              "section": "1. Academic Integrity and Plagiarism",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.681878
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 454.21,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g14",
+        "type": "ordinary",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "student-conduct-2026.pdf",
+            "page": 2,
+            "section": "2. Campus Computing and Network Use"
+          }
+        ],
+        "expect": "3",
+        "question": "How many devices can connect to eduroam Wi-Fi per account and what cloud storage quota is provided?",
+        "response": {
+          "request_id": "fc67ad73d3c540fc9c2a7a13442ff902",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "student-conduct-2026.pdf:0002",
+              "source": "student-conduct-2026.pdf",
+              "section": "2. Campus Computing and Network Use",
+              "page": 2,
+              "doc_version": "2026",
+              "score": 0.712624
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 346.88,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g15",
+        "type": "ordinary",
+        "difficulty": "standard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "student-conduct-2026.pdf",
+            "page": 3,
+            "section": "3. Student Societies and Campus Events"
+          }
+        ],
+        "expect": "15",
+        "question": "How many founding members are required to start a student society and what is the annual budget cap?",
+        "response": {
+          "request_id": "03931283c14c4ceb947249ed2a90ed8b",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "student-conduct-2026.pdf:0003",
+              "source": "student-conduct-2026.pdf",
+              "section": "3. Student Societies and Campus Events",
+              "page": 3,
+              "doc_version": "2026",
+              "score": 0.771314
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 384.3,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g16",
+        "type": "hard",
+        "difficulty": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "academic-rules-2026.md",
+            "page": 1,
+            "section": "1. Attendance"
+          }
+        ],
+        "expect": "15",
+        "question": "If I walk into class twenty minutes after the lecture begins, does that affect my eligibility to take finals?",
+        "response": {
+          "request_id": "d121d3e28a824aecadf92ddd54423ce8",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "academic-rules-2026.md:0001",
+              "source": "academic-rules-2026.md",
+              "section": "1. Attendance",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.755161
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 347.04,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g17",
+        "type": "hard",
+        "difficulty": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "academic-rules-2026.md",
+            "page": 1,
+            "section": "2. Academic warning"
+          },
+          {
+            "source": "internship-and-fyp-2026.md",
+            "page": 1,
+            "section": "1. Final year project eligibility"
+          }
+        ],
+        "expect": "2.00",
+        "question": "Can a student currently placed on academic warning register for Final Year Project I?",
+        "response": {
+          "request_id": "f4e0e87de70543d9a23b1d2361b264c9",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "academic-rules-2026.md:0002",
+              "source": "academic-rules-2026.md",
+              "section": "2. Academic warning",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.737649
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 372.65,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g18",
+        "type": "hard",
+        "difficulty": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "fees-2026.md",
+            "page": 1,
+            "section": "1. Tuition"
+          },
+          {
+            "source": "scholarships-2026.md",
+            "page": 1,
+            "section": "1. Merit scholarships"
+          }
+        ],
+        "expect": "50",
+        "question": "If a BS student holds a Gold Merit Scholarship and takes 15 credit hours, what percentage of the PKR 10,000 per-credit tuition is waived?",
+        "response": {
+          "request_id": "5ca1792d473843d2a0e90b340e51367d",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "fees-2026.md:0000",
+              "source": "fees-2026.md",
+              "section": "1. Tuition",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.767741
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 437.42,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g19",
+        "type": "hard",
+        "difficulty": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "student-conduct-2026.pdf",
+            "page": 1,
+            "section": "1. Academic Integrity and Plagiarism"
+          }
+        ],
+        "expect": "F",
+        "question": "What happens to a student caught copying homework a second time after a prior Turnitin warning?",
+        "response": {
+          "request_id": "7899ccfdd13a499f8e169bfeae5d4260",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "student-conduct-2026.pdf:0001",
+              "source": "student-conduct-2026.pdf",
+              "section": "1. Academic Integrity and Plagiarism",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.676905
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 338.49,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g20",
+        "type": "hard",
+        "difficulty": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "exams-and-grading-2026.md",
+            "page": 1,
+            "section": "3. Makeup examinations and unfair means"
+          },
+          {
+            "source": "student-conduct-2026.pdf",
+            "page": 1,
+            "section": "1. Academic Integrity and Plagiarism"
+          }
+        ],
+        "expect": "suspension",
+        "question": "Compare the penalty for cheating during an exam hall test versus a first-time plagiarism offence on a lab report.",
+        "response": {
+          "request_id": "41c457bcdba3408f8b666dc769d5c31e",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "student-conduct-2026.pdf:0001",
+              "source": "student-conduct-2026.pdf",
+              "section": "1. Academic Integrity and Plagiarism",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.766919
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 304.96,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g21",
+        "type": "hard",
+        "difficulty": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "library-regulations-2026.md",
+            "page": 1,
+            "section": "3. Overdue fines and digital resources"
+          }
+        ],
+        "expect": "50",
+        "question": "How can I read IEEE papers from home and what is the daily penalty if I return a book late?",
+        "response": {
+          "request_id": "6a4d86229dc14467ab4731006aa5d253",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "library-regulations-2026.md:0002",
+              "source": "library-regulations-2026.md",
+              "section": "3. Overdue fines and digital resources",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.767219
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 317.15,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g22",
+        "type": "abstain",
+        "difficulty": "standard",
+        "must_abstain": true,
+        "relevant": [],
+        "expect": null,
+        "question": "What is the semester fee and curfew time for a single room in the campus hostel?",
+        "response": {
+          "request_id": "48bd889688514eeba27e120daa6f143c",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "student-conduct-2026.pdf:0003",
+              "source": "student-conduct-2026.pdf",
+              "section": "3. Student Societies and Campus Events",
+              "page": 3,
+              "doc_version": "2026",
+              "score": 0.653056
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 341.66,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g23",
+        "type": "abstain",
+        "difficulty": "standard",
+        "must_abstain": true,
+        "relevant": [],
+        "expect": null,
+        "question": "What are the morning departure timings and routes for the university shuttle bus?",
+        "response": {
+          "request_id": "f169de957c5b4a60a88d2a536d1f37c2",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "library-regulations-2026.md:0000",
+              "source": "library-regulations-2026.md",
+              "section": "1. Operating hours",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.603266
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 376.56,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g24",
+        "type": "abstain",
+        "difficulty": "standard",
+        "must_abstain": true,
+        "relevant": [],
+        "expect": null,
+        "question": "Does the university provide student health and medical insurance for hospital bills?",
+        "response": {
+          "request_id": "9eaa4ddc16b84d0189bff0e61194b49c",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "student-conduct-2026.pdf:0002",
+              "source": "student-conduct-2026.pdf",
+              "section": "2. Campus Computing and Network Use",
+              "page": 2,
+              "doc_version": "2026",
+              "score": 0.635725
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 413.14,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g25",
+        "type": "abstain",
+        "difficulty": "standard",
+        "must_abstain": true,
+        "relevant": [],
+        "expect": null,
+        "question": "What are the opening hours and membership fees for the campus gymnasium and swimming pool?",
+        "response": {
+          "request_id": "8af8156bfc8a4c58bedd2228990c3725",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "student-conduct-2026.pdf:0003",
+              "source": "student-conduct-2026.pdf",
+              "section": "3. Student Societies and Campus Events",
+              "page": 3,
+              "doc_version": "2026",
+              "score": 0.617494
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 391.84,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g26",
+        "type": "abstain",
+        "difficulty": "standard",
+        "must_abstain": true,
+        "relevant": [],
+        "expect": null,
+        "question": "How much does an Alumni ID card cost and what discount does it give on transcripts?",
+        "response": {
+          "request_id": "493d9bd1de894a8cbe6f3e02c17f45a8",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "fees-2026.md:0001",
+              "source": "fees-2026.md",
+              "section": "2. Other charges",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.661774
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 358.65,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g27",
+        "type": "abstain",
+        "difficulty": "standard",
+        "must_abstain": true,
+        "relevant": [],
+        "expect": null,
+        "question": "What is the weekly lunch menu and meal plan price at the student cafeteria?",
+        "response": {
+          "request_id": "ab469cb8da9d480381dd75885174e98f",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "student-conduct-2026.pdf:0003",
+              "source": "student-conduct-2026.pdf",
+              "section": "3. Student Societies and Campus Events",
+              "page": 3,
+              "doc_version": "2026",
+              "score": 0.556454
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 396.07,
+        "faithful": true,
+        "judge_reason": "abstained"
+      },
+      {
+        "id": "g28",
+        "type": "abstain",
+        "difficulty": "standard",
+        "must_abstain": true,
+        "relevant": [],
+        "expect": null,
+        "question": "How much does a semester vehicle parking sticker cost for motorcycles at Gate 2?",
+        "response": {
+          "request_id": "47f0313755c94ae8a7dcff46845f2df5",
+          "answer": "I do not have enough relevant information in the indexed documents to answer that question.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "fees-2026.md:0001",
+              "source": "fees-2026.md",
+              "section": "2. Other charges",
+              "page": 1,
+              "doc_version": "2026",
+              "score": 0.569161
+            }
+          ],
+          "provider": "ollama"
+        },
+        "latency_ms": 360.04,
+        "faithful": true,
+        "judge_reason": "abstained"
+      }
+    ]
+  },
+  "run2": null,
+  "stochasticity": {}
+}

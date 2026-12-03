@@ -1,0 +1,51 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: eval-job
+  namespace: rahbar-ragops
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: eval-job
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: eval
+          image: rahbar-ragops-eval:v4
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: rahbar-config
+          env:
+            - name: API_URL
+              value: "http://api:8000"
+            - name: GATE_CONFIG_PATH
+              value: "/etc/rahbar/gate.yaml"
+            - name: EVAL_RESULTS_DIR
+              value: "/data/eval-results"
+            - name: EVAL_RUNS
+              value: "1"
+            - name: EVAL_LABEL
+              value: "k8s"
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "500m"
+              memory: "384Mi"
+          volumeMounts:
+            - name: gate-config
+              mountPath: /etc/rahbar
+              readOnly: true
+            - name: data
+              mountPath: /data
+      volumes:
+        - name: gate-config
+          configMap:
+            name: rahbar-gate-config
+        - name: data
+          persistentVolumeClaim:
+            claimName: ragops-data-pvc

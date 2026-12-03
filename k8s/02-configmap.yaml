@@ -1,0 +1,38 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: rahbar-config
+  namespace: rahbar-ragops
+data:
+  RETRIEVER: "chroma"
+  LLM_PROVIDER: "ollama-host"
+  EMBED_MODEL: "nomic-embed-text"
+  EMBED_VERSION: "1"
+  PIPELINE_VERSION: "baseline"
+  LLM_MODEL: "llama3.2:3b"
+  OLLAMA_URL: "http://host.docker.internal:11434"
+  CHROMA_HOST: "chroma"
+  CHROMA_PORT: "8000"
+  CHROMA_COLLECTION: "rahbar"
+  REDIS_HOST: "redis"
+  REDIS_PORT: "6379"
+  CACHE_ENABLED: "true"
+  CACHE_THRESHOLD: "0.95"
+  CACHE_TTL_SECONDS: "3600"
+  CHUNK_SIZE: "400"
+  CHUNK_OVERLAP: "50"
+  TOP_K: "5"
+  RERANKER: "none"
+  RERANK_POOL: "10"
+  RELEVANCE_FLOOR: "0.67"
+  PROMPT_TEMPLATE: "strict"
+  GUARDRAIL_ENABLED: "true"
+  TEMPERATURE: "0.0"
+  LLM_SEED: "42"
+  TRACE_LOG_PATH: "/data/traces/traces.jsonl"
+  CORPUS_DIR: "/data/corpus"
+  LAKE_DIR: "/data/lake"
+  VERIFY_MIN_CHARS: "100"
+  NEAR_DUPLICATE_THRESHOLD: "0.97"
+  RECENCY_ACTION: "archive"
+  LOG_LEVEL: "INFO"

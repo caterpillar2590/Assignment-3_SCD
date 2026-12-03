@@ -1,0 +1,32 @@
+{"id": "p01", "label": "paraphrase", "a": "What is the minimum lecture attendance needed to sit the final exam?", "b": "How much class attendance is required for final exam eligibility?"}
+{"id": "p02", "label": "paraphrase", "a": "A student whose CGPA drops below 2.00 is placed on academic warning.", "b": "Falling under a 2.00 cumulative GPA triggers academic probation warning."}
+{"id": "p03", "label": "paraphrase", "a": "The BS tuition fee is 10,000 PKR per credit hour.", "b": "Undergraduate students pay ten thousand rupees for each credit hour."}
+{"id": "p04", "label": "paraphrase", "a": "Full tuition is refunded if a course is dropped within the first 10 days.", "b": "Dropping a class during the opening ten days entitles you to a 100% fee refund."}
+{"id": "p05", "label": "paraphrase", "a": "How many books can an MS student borrow from the library?", "b": "What is the borrowing limit for master's students at the central library?"}
+{"id": "p06", "label": "paraphrase", "a": "An overdue fine of PKR 50 per day is charged for late book returns.", "b": "Returning a borrowed library book late costs fifty rupees each day."}
+{"id": "p07", "label": "paraphrase", "a": "Paper rechecking requests must be submitted within 7 days of result announcement.", "b": "Students have one week after grades are posted to apply for exam rechecking."}
+{"id": "p08", "label": "paraphrase", "a": "All assignments are checked on Turnitin with a 15 percent similarity limit.", "b": "Course submissions cannot exceed 15% plagiarism similarity in Turnitin."}
+{"id": "p09", "label": "paraphrase", "a": "Students need at least 90 credit hours to register for the Final Year Project.", "b": "Eligibility for FYP-I requires completing 90 or more credits."}
+{"id": "p10", "label": "paraphrase", "a": "Every undergraduate must complete a 6 to 8 week summer internship.", "b": "An industry internship lasting six to eight weeks is mandatory for undergrads."}
+{"id": "p11", "label": "paraphrase", "a": "The Dean's Merit Scholarship covers 100 percent of tuition for 3.85 GPA.", "b": "Achieving a 3.85 semester GPA qualifies top students for a full tuition waiver."}
+{"id": "p12", "label": "paraphrase", "a": "Teaching assistants receive a monthly stipend of PKR 18,000.", "b": "Graduate TAs are paid eighteen thousand rupees per month."}
+{"id": "p13", "label": "paraphrase", "a": "Eduroam Wi-Fi allows up to three concurrent devices per student account.", "b": "Each student may connect a maximum of 3 devices simultaneously to campus Wi-Fi."}
+{"id": "p14", "label": "paraphrase", "a": "A new student society requires 15 founding members and a faculty advisor.", "b": "Starting a campus club needs fifteen initial student members plus a faculty sponsor."}
+{"id": "p15", "label": "paraphrase", "a": "Arriving more than 15 minutes late to a lecture counts as an absence.", "b": "Being over fifteen minutes tardy for class is recorded as being absent."}
+{"id": "p16", "label": "paraphrase", "a": "Graduate students have remote VPN access to IEEE Xplore and ACM Digital Library.", "b": "Students can browse IEEE and ACM journals off campus through the OpenVPN portal."}
+{"id": "u01", "label": "unrelated", "a": "What is the minimum lecture attendance needed to sit the final exam?", "b": "How much does a semester vehicle parking sticker cost at Gate 2?"}
+{"id": "u02", "label": "unrelated", "a": "The BS tuition fee is 10,000 PKR per credit hour.", "b": "Peer-to-peer file sharing and cryptocurrency mining are prohibited on lab PCs."}
+{"id": "u03", "label": "unrelated", "a": "How many books can an MS student borrow from the library?", "b": "A makeup final exam is granted only for hospitalization or bereavement."}
+{"id": "u04", "label": "unrelated", "a": "Paper rechecking requests must be submitted within 7 days of result announcement.", "b": "Each student receives 50 GB of institutional Google Workspace cloud storage."}
+{"id": "u05", "label": "unrelated", "a": "Students need at least 90 credit hours to register for the Final Year Project.", "b": "What is the weekly lunch menu at the student cafeteria?"}
+{"id": "u06", "label": "unrelated", "a": "The Dean's Merit Scholarship covers 100 percent of tuition for 3.85 GPA.", "b": "The Central Library is closed on Sundays and gazetted public holidays."}
+{"id": "u07", "label": "unrelated", "a": "Teaching assistants receive a monthly stipend of PKR 18,000.", "b": "Event proposals must be submitted 10 working days before the scheduled date."}
+{"id": "u08", "label": "unrelated", "a": "All assignments are checked on Turnitin with a 15 percent similarity limit.", "b": "Full tuition is refunded when a course is dropped within the first 10 days."}
+{"id": "u09", "label": "unrelated", "a": "Eduroam Wi-Fi allows up to three concurrent devices per student account.", "b": "A student whose CGPA falls below 2.00 is placed on academic warning."}
+{"id": "u10", "label": "unrelated", "a": "Every undergraduate must complete a 6 to 8 week summer internship.", "b": "Transcript copies cost PKR 1,500 per copy from the accounts office."}
+{"id": "u11", "label": "unrelated", "a": "An overdue fine of PKR 50 per day is charged for late book returns.", "b": "FYP-II grading assigns 60 percent weight to the external examination panel."}
+{"id": "u12", "label": "unrelated", "a": "A new student society requires 15 founding members and a faculty advisor.", "b": "A letter grade of A requires at least 86 percent and carries 4.00 grade points."}
+{"id": "u13", "label": "unrelated", "a": "Arriving more than 15 minutes late to a lecture counts as an absence.", "b": "Need-based financial aid targets households earning below PKR 80,000 monthly."}
+{"id": "u14", "label": "unrelated", "a": "Graduate students have remote VPN access to IEEE Xplore and ACM Digital Library.", "b": "Cheating in an exam hall results in an F grade and one-semester suspension."}
+{"id": "u15", "label": "unrelated", "a": "A student may apply for a semester freeze for at most 2 consecutive semesters.", "b": "Course reserve textbooks are limited to 2-hour in-library reading."}
+{"id": "u16", "label": "unrelated", "a": "MS tuition is PKR 12,500 per credit hour and PhD tuition is PKR 15,000.", "b": "What are the opening hours for the campus swimming pool?"}

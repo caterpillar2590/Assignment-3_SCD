@@ -1,0 +1,554 @@
+{
+  "timestamp": "20261128T123703Z",
+  "golden": "eval\\golden.jsonl",
+  "golden_count": 28,
+  "live_count": 42,
+  "similarity_threshold": 0.72,
+  "min_coverage": 0.85,
+  "covered_count": 28,
+  "uncovered_count": 14,
+  "coverage": 0.6667,
+  "passed": false,
+  "uncovered_by_topic": {
+    "Career Services & Placement": [
+      {
+        "id": "l29",
+        "question": "When is the annual campus job fair and how do graduating students register a booth?",
+        "expected_topic": "career_services",
+        "max_similarity": 0.5732,
+        "nearest_golden_id": "g17",
+        "nearest_golden_question": "Can a student currently placed on academic warning register for Final Year Project I?",
+        "covered": false,
+        "inferred_topic": "Career Services & Placement"
+      },
+      {
+        "id": "l30",
+        "question": "Where can I book a one-on-one resume and CV review with the Career Services office?",
+        "expected_topic": "career_services",
+        "max_similarity": 0.5158,
+        "nearest_golden_id": "g10",
+        "nearest_golden_question": "Within how many days must a student apply for paper rechecking and what is the fee?",
+        "covered": false,
+        "inferred_topic": "Career Services & Placement"
+      },
+      {
+        "id": "l31",
+        "question": "How do employers reserve interview rooms through the campus placement portal?",
+        "expected_topic": "career_services",
+        "max_similarity": 0.5553,
+        "nearest_golden_id": "g16",
+        "nearest_golden_question": "If I walk into class twenty minutes after the lecture begins, does that affect my eligibility to take finals?",
+        "covered": false,
+        "inferred_topic": "Career Services & Placement"
+      },
+      {
+        "id": "l32",
+        "question": "Does the Career Services office run mock technical interviews before recruitment season?",
+        "expected_topic": "career_services",
+        "max_similarity": 0.5451,
+        "nearest_golden_id": "g10",
+        "nearest_golden_question": "Within how many days must a student apply for paper rechecking and what is the fee?",
+        "covered": false,
+        "inferred_topic": "Career Services & Placement"
+      },
+      {
+        "id": "l33",
+        "question": "How do final-semester students sign up for the alumni career mentorship programme?",
+        "expected_topic": "career_services",
+        "max_similarity": 0.621,
+        "nearest_golden_id": "g12",
+        "nearest_golden_question": "How long must the mandatory summer internship last and after which semester is it taken?",
+        "covered": false,
+        "inferred_topic": "Career Services & Placement"
+      }
+    ],
+    "International Exchange & Visas": [
+      {
+        "id": "l39",
+        "question": "What CGPA is required to apply for an Erasmus semester abroad exchange programme?",
+        "expected_topic": "international_exchange",
+        "max_similarity": 0.6937,
+        "nearest_golden_id": "g02",
+        "nearest_golden_question": "What CGPA puts a student on academic warning and after how many semesters are they dropped?",
+        "covered": false,
+        "inferred_topic": "International Exchange & Visas"
+      },
+      {
+        "id": "l40",
+        "question": "How do international students request a visa extension support letter from the International Office?",
+        "expected_topic": "international_exchange",
+        "max_similarity": 0.5506,
+        "nearest_golden_id": "g24",
+        "nearest_golden_question": "Does the university provide student health and medical insurance for hospital bills?",
+        "covered": false,
+        "inferred_topic": "International Exchange & Visas"
+      },
+      {
+        "id": "l41",
+        "question": "How are course credits transferred back after completing a semester at a foreign partner university?",
+        "expected_topic": "international_exchange",
+        "max_similarity": 0.6397,
+        "nearest_golden_id": "g03",
+        "nearest_golden_question": "When a student repeats a course, which grade counts toward the CGPA?",
+        "covered": false,
+        "inferred_topic": "International Exchange & Visas"
+      },
+      {
+        "id": "l42",
+        "question": "Where do I apply for a No Objection Certificate (NOC) for an international student conference?",
+        "expected_topic": "international_exchange",
+        "max_similarity": 0.5911,
+        "nearest_golden_id": "g01",
+        "nearest_golden_question": "What is the minimum attendance percentage required to sit the final examination?",
+        "covered": false,
+        "inferred_topic": "International Exchange & Visas"
+      }
+    ],
+    "Mental Health & Counseling": [
+      {
+        "id": "l34",
+        "question": "How do I book a confidential appointment with a psychologist at the student counseling center?",
+        "expected_topic": "counseling_wellness",
+        "max_similarity": 0.4998,
+        "nearest_golden_id": "g10",
+        "nearest_golden_question": "Within how many days must a student apply for paper rechecking and what is the fee?",
+        "covered": false,
+        "inferred_topic": "Mental Health & Counseling"
+      },
+      {
+        "id": "l35",
+        "question": "What are the walk-in hours for the campus mental health and wellness clinic?",
+        "expected_topic": "counseling_wellness",
+        "max_similarity": 0.6449,
+        "nearest_golden_id": "g25",
+        "nearest_golden_question": "What are the opening hours and membership fees for the campus gymnasium and swimming pool?",
+        "covered": false,
+        "inferred_topic": "Mental Health & Counseling"
+      },
+      {
+        "id": "l36",
+        "question": "Is there an after-hours crisis helpline for students experiencing severe exam anxiety?",
+        "expected_topic": "counseling_wellness",
+        "max_similarity": 0.6027,
+        "nearest_golden_id": "g16",
+        "nearest_golden_question": "If I walk into class twenty minutes after the lecture begins, does that affect my eligibility to take finals?",
+        "covered": false,
+        "inferred_topic": "Mental Health & Counseling"
+      },
+      {
+        "id": "l37",
+        "question": "Does the counseling center host weekly stress management and peer support workshops?",
+        "expected_topic": "counseling_wellness",
+        "max_similarity": 0.5127,
+        "nearest_golden_id": "g27",
+        "nearest_golden_question": "What is the weekly lunch menu and meal plan price at the student cafeteria?",
+        "covered": false,
+        "inferred_topic": "Mental Health & Counseling"
+      },
+      {
+        "id": "l38",
+        "question": "Are student therapy sessions at the campus wellness center kept confidential from faculty?",
+        "expected_topic": "counseling_wellness",
+        "max_similarity": 0.5775,
+        "nearest_golden_id": "g24",
+        "nearest_golden_question": "Does the university provide student health and medical insurance for hospital bills?",
+        "covered": false,
+        "inferred_topic": "Mental Health & Counseling"
+      }
+    ]
+  },
+  "matches": [
+    {
+      "id": "l01",
+      "question": "How much attendance do I need so I do not get an FA grade?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.7304,
+      "nearest_golden_id": "g01",
+      "nearest_golden_question": "What is the minimum attendance percentage required to sit the final examination?",
+      "covered": true
+    },
+    {
+      "id": "l02",
+      "question": "When is an undergraduate student put on academic warning?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8165,
+      "nearest_golden_id": "g17",
+      "nearest_golden_question": "Can a student currently placed on academic warning register for Final Year Project I?",
+      "covered": true
+    },
+    {
+      "id": "l03",
+      "question": "How many semesters on warning lead to being dropped from the degree?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8791,
+      "nearest_golden_id": "g02",
+      "nearest_golden_question": "What CGPA puts a student on academic warning and after how many semesters are they dropped?",
+      "covered": true
+    },
+    {
+      "id": "l04",
+      "question": "If I retake a course and score lower, which grade counts?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8165,
+      "nearest_golden_id": "g03",
+      "nearest_golden_question": "When a student repeats a course, which grade counts toward the CGPA?",
+      "covered": true
+    },
+    {
+      "id": "l05",
+      "question": "If I arrive 20 minutes late to lecture, does it count as an absence?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.805,
+      "nearest_golden_id": "g16",
+      "nearest_golden_question": "If I walk into class twenty minutes after the lecture begins, does that affect my eligibility to take finals?",
+      "covered": true
+    },
+    {
+      "id": "l06",
+      "question": "What is the fee per credit hour for BS Computer Science?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8081,
+      "nearest_golden_id": "g04",
+      "nearest_golden_question": "How much is the BS tuition fee per credit hour in PKR?",
+      "covered": true
+    },
+    {
+      "id": "l07",
+      "question": "How much is the tuition fee per credit hour for BS students?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8957,
+      "nearest_golden_id": "g04",
+      "nearest_golden_question": "How much is the BS tuition fee per credit hour in PKR?",
+      "covered": true
+    },
+    {
+      "id": "l08",
+      "question": "What is the charge for an official transcript copy?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8298,
+      "nearest_golden_id": "g05",
+      "nearest_golden_question": "What is the fee for late registration and for a copy of a transcript?",
+      "covered": true
+    },
+    {
+      "id": "l09",
+      "question": "How much is the late course registration penalty?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8071,
+      "nearest_golden_id": "g05",
+      "nearest_golden_question": "What is the fee for late registration and for a copy of a transcript?",
+      "covered": true
+    },
+    {
+      "id": "l10",
+      "question": "Do I get a full refund if I drop a course in the first week?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.7772,
+      "nearest_golden_id": "g06",
+      "nearest_golden_question": "What is the tuition refund policy if a student drops a course on day 15?",
+      "covered": true
+    },
+    {
+      "id": "l11",
+      "question": "What GPA gets me the 100% Dean's Merit Scholarship?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.845,
+      "nearest_golden_id": "g07",
+      "nearest_golden_question": "What GPA is needed for the Dean's Merit Scholarship and what tuition waiver does it grant?",
+      "covered": true
+    },
+    {
+      "id": "l12",
+      "question": "What CGPA is required to keep my merit scholarship next semester?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.7553,
+      "nearest_golden_id": "g02",
+      "nearest_golden_question": "What CGPA puts a student on academic warning and after how many semesters are they dropped?",
+      "covered": true
+    },
+    {
+      "id": "l13",
+      "question": "What is the tuition waiver percentage for a Gold Merit Scholarship?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8182,
+      "nearest_golden_id": "g07",
+      "nearest_golden_question": "What GPA is needed for the Dean's Merit Scholarship and what tuition waiver does it grant?",
+      "covered": true
+    },
+    {
+      "id": "l14",
+      "question": "What family income qualifies for need-based financial aid?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.9013,
+      "nearest_golden_id": "g08",
+      "nearest_golden_question": "What is the household income limit for need-based financial aid?",
+      "covered": true
+    },
+    {
+      "id": "l15",
+      "question": "What percentage score is needed for an A- grade?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.876,
+      "nearest_golden_id": "g09",
+      "nearest_golden_question": "What minimum percentage and grade points correspond to an A- grade?",
+      "covered": true
+    },
+    {
+      "id": "l16",
+      "question": "How much does final exam paper rechecking cost?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8072,
+      "nearest_golden_id": "g10",
+      "nearest_golden_question": "Within how many days must a student apply for paper rechecking and what is the fee?",
+      "covered": true
+    },
+    {
+      "id": "l17",
+      "question": "What is the penalty for cheating during a final exam hall test?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8271,
+      "nearest_golden_id": "g20",
+      "nearest_golden_question": "Compare the penalty for cheating during an exam hall test versus a first-time plagiarism offence on a lab report.",
+      "covered": true
+    },
+    {
+      "id": "l18",
+      "question": "What is the punishment for bringing a phone into the exam hall?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.7323,
+      "nearest_golden_id": "g20",
+      "nearest_golden_question": "Compare the penalty for cheating during an exam hall test versus a first-time plagiarism offence on a lab report.",
+      "covered": true
+    },
+    {
+      "id": "l19",
+      "question": "How many books can an MS student borrow from the central library?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8949,
+      "nearest_golden_id": "g11",
+      "nearest_golden_question": "How many books can an MS student borrow from the library and for how many days?",
+      "covered": true
+    },
+    {
+      "id": "l20",
+      "question": "How many books can a BS student borrow at once?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8368,
+      "nearest_golden_id": "g11",
+      "nearest_golden_question": "How many books can an MS student borrow from the library and for how many days?",
+      "covered": true
+    },
+    {
+      "id": "l21",
+      "question": "What is the overdue library fine per day and how do I read IEEE papers?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8298,
+      "nearest_golden_id": "g21",
+      "nearest_golden_question": "How can I read IEEE papers from home and what is the daily penalty if I return a book late?",
+      "covered": true
+    },
+    {
+      "id": "l22",
+      "question": "Can a student on academic warning register for Final Year Project I?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.9907,
+      "nearest_golden_id": "g17",
+      "nearest_golden_question": "Can a student currently placed on academic warning register for Final Year Project I?",
+      "covered": true
+    },
+    {
+      "id": "l23",
+      "question": "What happens if a student commits plagiarism a second time on Turnitin?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8778,
+      "nearest_golden_id": "g19",
+      "nearest_golden_question": "What happens to a student caught copying homework a second time after a prior Turnitin warning?",
+      "covered": true
+    },
+    {
+      "id": "l24",
+      "question": "What is the difference between exam cheating penalty and first plagiarism offence?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.9074,
+      "nearest_golden_id": "g20",
+      "nearest_golden_question": "Compare the penalty for cheating during an exam hall test versus a first-time plagiarism offence on a lab report.",
+      "covered": true
+    },
+    {
+      "id": "l25",
+      "question": "How many weeks is the mandatory summer internship?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.9174,
+      "nearest_golden_id": "g12",
+      "nearest_golden_question": "How long must the mandatory summer internship last and after which semester is it taken?",
+      "covered": true
+    },
+    {
+      "id": "l26",
+      "question": "What Turnitin similarity percentage is acceptable?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8102,
+      "nearest_golden_id": "g13",
+      "nearest_golden_question": "What is the maximum Turnitin similarity index permitted for assignments?",
+      "covered": true
+    },
+    {
+      "id": "l27",
+      "question": "How many devices can I connect on eduroam Wi-Fi?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.867,
+      "nearest_golden_id": "g14",
+      "nearest_golden_question": "How many devices can connect to eduroam Wi-Fi per account and what cloud storage quota is provided?",
+      "covered": true
+    },
+    {
+      "id": "l28",
+      "question": "How many students do we need to form a new student society?",
+      "expected_topic": "in_domain",
+      "max_similarity": 0.8183,
+      "nearest_golden_id": "g15",
+      "nearest_golden_question": "How many founding members are required to start a student society and what is the annual budget cap?",
+      "covered": true
+    },
+    {
+      "id": "l29",
+      "question": "When is the annual campus job fair and how do graduating students register a booth?",
+      "expected_topic": "career_services",
+      "max_similarity": 0.5732,
+      "nearest_golden_id": "g17",
+      "nearest_golden_question": "Can a student currently placed on academic warning register for Final Year Project I?",
+      "covered": false,
+      "inferred_topic": "Career Services & Placement"
+    },
+    {
+      "id": "l30",
+      "question": "Where can I book a one-on-one resume and CV review with the Career Services office?",
+      "expected_topic": "career_services",
+      "max_similarity": 0.5158,
+      "nearest_golden_id": "g10",
+      "nearest_golden_question": "Within how many days must a student apply for paper rechecking and what is the fee?",
+      "covered": false,
+      "inferred_topic": "Career Services & Placement"
+    },
+    {
+      "id": "l31",
+      "question": "How do employers reserve interview rooms through the campus placement portal?",
+      "expected_topic": "career_services",
+      "max_similarity": 0.5553,
+      "nearest_golden_id": "g16",
+      "nearest_golden_question": "If I walk into class twenty minutes after the lecture begins, does that affect my eligibility to take finals?",
+      "covered": false,
+      "inferred_topic": "Career Services & Placement"
+    },
+    {
+      "id": "l32",
+      "question": "Does the Career Services office run mock technical interviews before recruitment season?",
+      "expected_topic": "career_services",
+      "max_similarity": 0.5451,
+      "nearest_golden_id": "g10",
+      "nearest_golden_question": "Within how many days must a student apply for paper rechecking and what is the fee?",
+      "covered": false,
+      "inferred_topic": "Career Services & Placement"
+    },
+    {
+      "id": "l33",
+      "question": "How do final-semester students sign up for the alumni career mentorship programme?",
+      "expected_topic": "career_services",
+      "max_similarity": 0.621,
+      "nearest_golden_id": "g12",
+      "nearest_golden_question": "How long must the mandatory summer internship last and after which semester is it taken?",
+      "covered": false,
+      "inferred_topic": "Career Services & Placement"
+    },
+    {
+      "id": "l34",
+      "question": "How do I book a confidential appointment with a psychologist at the student counseling center?",
+      "expected_topic": "counseling_wellness",
+      "max_similarity": 0.4998,
+      "nearest_golden_id": "g10",
+      "nearest_golden_question": "Within how many days must a student apply for paper rechecking and what is the fee?",
+      "covered": false,
+      "inferred_topic": "Mental Health & Counseling"
+    },
+    {
+      "id": "l35",
+      "question": "What are the walk-in hours for the campus mental health and wellness clinic?",
+      "expected_topic": "counseling_wellness",
+      "max_similarity": 0.6449,
+      "nearest_golden_id": "g25",
+      "nearest_golden_question": "What are the opening hours and membership fees for the campus gymnasium and swimming pool?",
+      "covered": false,
+      "inferred_topic": "Mental Health & Counseling"
+    },
+    {
+      "id": "l36",
+      "question": "Is there an after-hours crisis helpline for students experiencing severe exam anxiety?",
+      "expected_topic": "counseling_wellness",
+      "max_similarity": 0.6027,
+      "nearest_golden_id": "g16",
+      "nearest_golden_question": "If I walk into class twenty minutes after the lecture begins, does that affect my eligibility to take finals?",
+      "covered": false,
+      "inferred_topic": "Mental Health & Counseling"
+    },
+    {
+      "id": "l37",
+      "question": "Does the counseling center host weekly stress management and peer support workshops?",
+      "expected_topic": "counseling_wellness",
+      "max_similarity": 0.5127,
+      "nearest_golden_id": "g27",
+      "nearest_golden_question": "What is the weekly lunch menu and meal plan price at the student cafeteria?",
+      "covered": false,
+      "inferred_topic": "Mental Health & Counseling"
+    },
+    {
+      "id": "l38",
+      "question": "Are student therapy sessions at the campus wellness center kept confidential from faculty?",
+      "expected_topic": "counseling_wellness",
+      "max_similarity": 0.5775,
+      "nearest_golden_id": "g24",
+      "nearest_golden_question": "Does the university provide student health and medical insurance for hospital bills?",
+      "covered": false,
+      "inferred_topic": "Mental Health & Counseling"
+    },
+    {
+      "id": "l39",
+      "question": "What CGPA is required to apply for an Erasmus semester abroad exchange programme?",
+      "expected_topic": "international_exchange",
+      "max_similarity": 0.6937,
+      "nearest_golden_id": "g02",
+      "nearest_golden_question": "What CGPA puts a student on academic warning and after how many semesters are they dropped?",
+      "covered": false,
+      "inferred_topic": "International Exchange & Visas"
+    },
+    {
+      "id": "l40",
+      "question": "How do international students request a visa extension support letter from the International Office?",
+      "expected_topic": "international_exchange",
+      "max_similarity": 0.5506,
+      "nearest_golden_id": "g24",
+      "nearest_golden_question": "Does the university provide student health and medical insurance for hospital bills?",
+      "covered": false,
+      "inferred_topic": "International Exchange & Visas"
+    },
+    {
+      "id": "l41",
+      "question": "How are course credits transferred back after completing a semester at a foreign partner university?",
+      "expected_topic": "international_exchange",
+      "max_similarity": 0.6397,
+      "nearest_golden_id": "g03",
+      "nearest_golden_question": "When a student repeats a course, which grade counts toward the CGPA?",
+      "covered": false,
+      "inferred_topic": "International Exchange & Visas"
+    },
+    {
+      "id": "l42",
+      "question": "Where do I apply for a No Objection Certificate (NOC) for an international student conference?",
+      "expected_topic": "international_exchange",
+      "max_similarity": 0.5911,
+      "nearest_golden_id": "g01",
+      "nearest_golden_question": "What is the minimum attendance percentage required to sit the final examination?",
+      "covered": false,
+      "inferred_topic": "International Exchange & Visas"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Students borrowing sports equipment from the Athletics Office must leave their student ID card at the desk and return all items before 6:00 PM on the same day. Damaged equipment is billed at replacement cost.
